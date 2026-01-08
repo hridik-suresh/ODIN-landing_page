@@ -111,3 +111,22 @@ section{
     color: rgb(103, 103, 103);
     font-size: 15px;
 }
+
+/* quote section */
+.quote-section{
+    background-color: #E5E7EB;
+}
+.quote-container{
+    padding: 50px 50px 50px 50px;
+}
+.quote-container h2{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+.name-box{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    padding: 0px 50px 0px 50px;
+}
