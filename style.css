@@ -130,3 +130,21 @@ section{
     justify-content: flex-end;
     padding: 0px 50px 0px 50px;
 }
+
+/* signup section */
+.signup-container{
+        padding: 50px 50px 50px 50px;
+}
+.action-box{
+    width: 100%;
+    background-color: #3882F6;
+    padding: 50px 40px 50px 40px;
+    border-radius: 10px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.action-box button{
+    border: 2px solid white;
+}
