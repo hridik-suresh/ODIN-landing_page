@@ -148,3 +148,14 @@ section{
 .action-box button{
     border: 2px solid white;
 }
+
+/* footer */
+footer{
+    background-color: #1F2937;
+    width: 100%;
+}
+.footer-container {
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
